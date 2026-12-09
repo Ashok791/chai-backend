@@ -1,0 +1,7 @@
+{
+    "singleQuote": false,
+    "bracktSpacing": true,
+    "tabWidth": 2, 
+    "trailingCome": "es5",
+    "semi": true
+}
