@@ -10,7 +10,7 @@ import fs from "fs"
         api_secret: process.env.CLOUDINARY_API_SECRET
     });
     
-    const uploadOncloudinary = async (localFilePath) => {
+    const uploadOnCloudinary = async (localFilePath) => {
         try {
             if(!localFilePath) return null
             // upload the file on cloudinary
@@ -22,9 +22,9 @@ import fs from "fs"
                 response.url );
                 return response;
         } catch (error) {
-        fs.unlinkSysc(localFilePath)// remove the locally saved temporary file as the upload operation got failed
+        fs.unlinkSync(localFilePath)// remove the locally saved temporary file as the upload operation got failed
         return null;
         }
     }
     
-  export  {uploadOncloudinary}
+  export  {uploadOnCloudinary}

@@ -8,9 +8,9 @@ class ApiError extends Error {
         super(message)
         this.statusCode = statusCode
         this.data = null 
-        this.meassage = message
+        this.message = message
         this.success = false;
-        this.error = errors
+        this.error = error
         
         if( stack) {
             this.stack = this.stack
